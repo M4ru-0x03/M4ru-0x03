@@ -1,0 +1,14 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="880" height="250" viewBox="0 0 880 250" role="img">
+<rect width="880" height="250" rx="10" fill="#0d1117" stroke="#222b36"/>
+<circle cx="30" cy="30" r="3" fill="#6fb3a8"/>
+<text x="42" y="34" font-family="ui-monospace,SFMono-Regular,Menlo,Consolas,monospace" font-size="11" fill="#7d8896">~/M4ru-0x03 · online</text>
+<text x="32" y="112" font-family="-apple-system,Segoe UI,Helvetica,Arial,sans-serif" font-size="56" font-weight="800" fill="#e6edf3">Nathan Lima</text>
+<rect x="34" y="128" width="64" height="3" rx="1.5" fill="#6fb3a8"/>
+<text x="32" y="162" font-family="ui-monospace,SFMono-Regular,Menlo,Consolas,monospace" font-size="12" letter-spacing="2" fill="#8aa4c8">CYBERSECURITY ANALYST  ·  VULNERABILITY RESEARCH  ·  BLUE TEAM</text>
+<text x="32" y="196" font-family="ui-monospace,SFMono-Regular,Menlo,Consolas,monospace" font-size="13" fill="#e6edf3"><tspan fill="#6fb3a8">&gt; </tspan>finding authorization bugs before attackers do</text>
+<text x="32" y="226" font-family="ui-monospace,SFMono-Regular,Menlo,Consolas,monospace" font-size="10" letter-spacing="2" fill="#7d8896">APPSEC · VULN MANAGEMENT · SECURITY AUTOMATION · CLOUD</text>
+<rect x="626" y="52" width="230" height="150" rx="8" fill="#10151c" stroke="#222b36"/>
+<circle cx="666" cy="68" r="3.5" fill="#3a4350"/><circle cx="679" cy="68" r="3.5" fill="#3a4350"/><circle cx="692" cy="68" r="3.5" fill="#3a4350"/>
+<text x="840" y="71" font-family="ui-monospace,SFMono-Regular,Menlo,Consolas,monospace" font-size="9" fill="#7d8896" text-anchor="end">nathan.ts</text>
+<text x="642" y="104" font-family="ui-monospace,SFMono-Regular,Menlo,Consolas,monospace" font-size="11"><tspan fill="#8aa4c8">focus</tspan><tspan fill="#7d8896">: </tspan><tspan fill="#e6edf3">"vulnerability research"</tspan><tspan fill="#7d8896">,</tspan></text><text x="642" y="124" font-family="ui-monospace,SFMono-Regular,Menlo,Consolas,monospace" font-size="11"><tspan fill="#8aa4c8">role</tspan><tspan fill="#7d8896">: </tspan><tspan fill="#e6edf3">"cybersecurity analyst"</tspan><tspan fill="#7d8896">,</tspan></text><text x="642" y="144" font-family="ui-monospace,SFMono-Regular,Menlo,Consolas,monospace" font-size="11"><tspan fill="#8aa4c8">side</tspan><tspan fill="#7d8896">: </tspan><tspan fill="#e6edf3">"blue team"</tspan><tspan fill="#7d8896">,</tspan></text><text x="642" y="164" font-family="ui-monospace,SFMono-Regular,Menlo,Consolas,monospace" font-size="11"><tspan fill="#8aa4c8">disclosed</tspan><tspan fill="#7d8896">: </tspan><tspan fill="#e6edf3">"14 CVEs"</tspan><tspan fill="#7d8896">,</tspan></text><text x="642" y="184" font-family="ui-monospace,SFMono-Regular,Menlo,Consolas,monospace" font-size="11"><tspan fill="#8aa4c8">stack</tspan><tspan fill="#7d8896">: </tspan><tspan fill="#e6edf3">["php", "python"]</tspan><tspan fill="#7d8896">,</tspan></text>
+</svg>
