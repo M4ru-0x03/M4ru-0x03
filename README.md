@@ -63,7 +63,7 @@ Vulnerabilities I found in open-source projects and disclosed to the maintainers
 
 <div align="center">
 
-<p><em>Open to conversations about vulnerability research, AppSec and defensive security.</em></p>
+<p><em>Open to conversations about vulnerability research, AppSec, ofernsive and defensive security.</em></p>
 
 <a href="https://www.linkedin.com/in/nathanlima-cyber/">LinkedIn</a> ·
 <a href="https://github.com/M4ru-0x03/advisories">Advisories</a> ·
