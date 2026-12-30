@@ -4,6 +4,7 @@
 
 <br/>
 
+<a href="https://nathanlima.tec.br/en/"><img src="https://img.shields.io/badge/WEBSITE-10151c?style=for-the-badge&logo=googlechrome&logoColor=8aa4c8" alt="Website: nathanlima.tec.br" /></a>
 <a href="https://www.linkedin.com/in/nathanlima-cyber/"><img src="https://img.shields.io/badge/LINKEDIN-10151c?style=for-the-badge&logo=linkedin&logoColor=8aa4c8" alt="LinkedIn" /></a>
 <a href="https://github.com/M4ru-0x03/advisories"><img src="https://img.shields.io/badge/SECURITY%20ADVISORIES-6fb3a8?style=for-the-badge&logo=github&logoColor=0d1117" alt="Security advisories" /></a>
 
@@ -17,7 +18,7 @@
 
 ## <img src="profile/title-research.svg" width="880" alt="02 / Published research" />
 
-Vulnerabilities I found in open-source projects and disclosed to the maintainers first. Each one links to its public advisory or CVE record; CVE IDs were assigned by the GitHub and CERT/CC CNAs. More reports, with CWE, CVSS and fixed version, are in [`advisories`](https://github.com/M4ru-0x03/advisories).
+Vulnerabilities I found in open-source projects and disclosed to the maintainers first. Each one links to its public advisory or CVE record; CVE IDs were assigned by the GitHub and CERT/CC CNAs. A page for each CVE, with impact and fix, is at [nathanlima.tec.br](https://nathanlima.tec.br/en/cves/). More reports, with CWE, CVSS and fixed version, are in [`advisories`](https://github.com/M4ru-0x03/advisories).
 
 | Project | CVE | Advisory |
 |---|---|---|
@@ -66,6 +67,7 @@ Vulnerabilities I found in open-source projects and disclosed to the maintainers
 
 <p><em>Open to conversations about vulnerability research, AppSec, offensive and defensive security.</em></p>
 
+<a href="https://nathanlima.tec.br/en/">Website</a> ·
 <a href="https://www.linkedin.com/in/nathanlima-cyber/">LinkedIn</a> ·
 <a href="https://github.com/M4ru-0x03/advisories">Advisories</a> ·
 <a href="https://github.com/M4ru-0x03?tab=repositories">Repositories</a>
