@@ -12,12 +12,12 @@
 ## <img src="profile/title-about.svg" width="880" alt="01 / About" />
 
 <p align="center">
-  <img src="profile/about-card.svg" width="880" alt="Cybersecurity analyst focused on Blue Team, vulnerability management and security automation. 14 CVEs published in 2026." />
+  <img src="profile/about-card.svg" width="880" alt="Cybersecurity analyst focused on Blue Team, vulnerability management and security automation. 15 CVEs published in 2026." />
 </p>
 
 ## <img src="profile/title-research.svg" width="880" alt="02 / Published research" />
 
-Vulnerabilities I found in open-source projects and disclosed to the maintainers first. All advisories are public on GitHub; CVE IDs were assigned by the GitHub CNA. More reports, with CWE, CVSS and fixed version, are in [`advisories`](https://github.com/M4ru-0x03/advisories).
+Vulnerabilities I found in open-source projects and disclosed to the maintainers first. Each one links to its public advisory or CVE record; CVE IDs were assigned by the GitHub and CERT/CC CNAs. More reports, with CWE, CVSS and fixed version, are in [`advisories`](https://github.com/M4ru-0x03/advisories).
 
 | Project | CVE | Advisory |
 |---|---|---|
@@ -35,6 +35,7 @@ Vulnerabilities I found in open-source projects and disclosed to the maintainers
 | web2project | `CVE-2026-150211` | [GHSA-5748-w3cw-m24j](https://github.com/web2project/web2project/security/advisories/GHSA-5748-w3cw-m24j) |
 | Mailu | `CVE-2026-150212` | [GHSA-hfcv-f5hp-rgrv](https://github.com/Mailu/Mailu/security/advisories/GHSA-hfcv-f5hp-rgrv) |
 | PowerDNS-Admin | `CVE-2026-150213` | [GHSA-6ffw-mcm3-p8pr](https://github.com/PowerDNS-Admin/PowerDNS-Admin/security/advisories/GHSA-6ffw-mcm3-p8pr) |
+| VINCE (CERT/CC) | `CVE-2026-154393` | [cve.org record](https://www.cve.org/CVERecord?id=CVE-2026-154393) |
 
 ## <img src="profile/title-projects.svg" width="880" alt="03 / Projects" />
 
@@ -63,7 +64,7 @@ Vulnerabilities I found in open-source projects and disclosed to the maintainers
 
 <div align="center">
 
-<p><em>Open to conversations about vulnerability research, AppSec, ofernsive and defensive security.</em></p>
+<p><em>Open to conversations about vulnerability research, AppSec, offensive and defensive security.</em></p>
 
 <a href="https://www.linkedin.com/in/nathanlima-cyber/">LinkedIn</a> ·
 <a href="https://github.com/M4ru-0x03/advisories">Advisories</a> ·
