@@ -12,7 +12,7 @@ def save(name, w, h, body):
 # header
 code = [("const","nathan"),]
 rows = [("focus", '"vulnerability research"'), ("role", '"cybersecurity analyst"'), ("side", '"blue team"'),
-        ("disclosed", '"14 CVEs"'), ("stack", '["php", "python"]')]
+        ("disclosed", '"18 CVEs"'), ("stack", '["php", "python"]')]
 code_svg = "".join(f'<text x="672" y="{104+i*20}" font-family="{MONO}" font-size="11"><tspan fill="{ACC2}">{k}</tspan><tspan fill="{MUT}">: </tspan><tspan fill="{TXT}">{v}</tspan><tspan fill="{MUT}">,</tspan></text>' for i,(k,v) in enumerate(rows))
 save("header.svg", 880, 250, f'''
 <rect width="880" height="250" rx="10" fill="{BG}" stroke="{LINE}"/>
@@ -42,10 +42,10 @@ for n,(a,b) in {"about":("01","About"),"research":("02","Published research"),"p
 # about card
 lines = ["Cybersecurity analyst focused on Blue Team operations, vulnerability management and security automation.",
          "On the side, I hunt vulnerabilities in open-source projects and report them responsibly:",
-         "14 CVEs published in 2026, with a focus on authorization flaws."]
+         "18 CVEs published, with a focus on authorization flaws."]
 t = "".join(f'<text x="34" y="{46+i*26}" font-family="{SANS}" font-size="16" fill="{TXT}">{l}</text>' for i,l in enumerate(lines))
 facts = [("FOCUS","Blue Team · vulnerability management · security automation"),("RESEARCH","Open-source AppSec · coordinated disclosure"),
-         ("SHIPPED","14 CVEs · 9 projects · Dec 2026"),("LANGUAGES","Portuguese (native) · English")]
+         ("SHIPPED","18 CVEs · 12 projects · Jan 2027"),("LANGUAGES","Portuguese (native) · English")]
 f = "".join(f'<text x="34" y="{160+i*30}" font-family="{MONO}" font-size="11" letter-spacing="2" fill="{ACC}">{k}</text><text x="190" y="{160+i*30}" font-family="{SANS}" font-size="14" fill="{TXT}">{v}</text>' for i,(k,v) in enumerate(facts))
 save("about-card.svg", 880, 280, f'''
 <rect x="0.5" y="0.5" width="879" height="279" rx="8" fill="{CARD}" stroke="{LINE}"/>
